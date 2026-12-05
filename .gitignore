@@ -146,5 +146,8 @@ _minted-presentation/
 # Ruff
 .ruff_cache
 
+# ANTLR-generated parser
+project/generated/
+
 # MacOS
 .DS_Store

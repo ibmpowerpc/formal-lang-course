@@ -24,5 +24,8 @@ jobs:
       - name: Sync dependencies
         run: rye sync
 
+      - name: Generate ANTLR parser
+        run: rye run python scripts/generate_parser.py
+
       - name: Run tests
-        run: python scripts/run_tests.py
+        run: rye run python scripts/run_tests.py
